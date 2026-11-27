@@ -1,0 +1,62 @@
+# Variables de entorno — nunca subir al repositorio
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Testing y cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Ruff
+.ruff_cache/
+
+# Node.js (herramientas locales de Railway IaC)
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.override.yml
+
+# Export temporal para compartir el código con un LLM externo (no versionar)
+PROYECTO_COMPLETO.txt
+
+# Credenciales sueltas: nunca al repo
+google.txt
+*credenciales*
+client_secret_*.json
+*service_account*.json
+
+# Variantes locales y respaldos del bot
+.env.*
+!.env.example
+brujula_backup_*.json
